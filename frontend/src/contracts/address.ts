@@ -1,0 +1,2 @@
+export const SIMPLE_STORAGE_ADDRESS = 
+"0x46406c8b1ed241e190ff341c472ff7f609eaefec";
